@@ -1,0 +1,126 @@
+/* Broadway Signature — SVG Icon System (replaces emojis) */
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--gold, #C9A84C);
+  line-height: 0;
+}
+.icon svg {
+  width: 1.25em;
+  height: 1.25em;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.icon--lg svg { width: 1.75em; height: 1.75em; }
+.icon--xl svg { width: 2.25em; height: 2.25em; }
+.icon--fill svg { fill: currentColor; stroke: none; }
+
+.service-icon .icon svg,
+.why-icon-wrap .icon svg,
+.step-circle .icon svg,
+.contact-icon .icon svg,
+.contact-detail-icon .icon svg,
+.page-hero-icon .icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.social-link .icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.nav-logo-img {
+  height: 44px;
+  width: auto;
+  display: block;
+}
+.footer-logo-img {
+  height: 72px;
+  width: auto;
+  margin-bottom: 8px;
+}
+
+.nav-phone {
+  font-family: var(--font-ui);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold, #C9A84C);
+  text-decoration: none;
+  white-space: nowrap;
+  margin-right: 16px;
+}
+.nav-phone:hover { color: var(--gold-light, #E8C87A); }
+
+@media (max-width: 1024px) {
+  .nav-phone { display: none; }
+}
+
+.inventory-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+.inventory-card {
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid rgba(201,168,76,0.18);
+  background: rgba(255,255,255,0.6);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  text-decoration: none;
+  color: inherit;
+}
+.inventory-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(15,61,46,0.12);
+}
+.inventory-card img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  display: block;
+}
+.inventory-card-body {
+  padding: 16px 18px 20px;
+}
+.inventory-card-body h3 {
+  font-family: var(--font-head);
+  font-size: 17px;
+  color: #24352f;
+  margin-bottom: 6px;
+}
+.inventory-card-body p {
+  font-size: 14px;
+  color: #5a6b65;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+.inventory-card-body span {
+  font-family: var(--font-ui);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #C9A84C;
+}
+
+.reviews-cta {
+  text-align: center;
+  margin-top: 36px;
+}
+.reviews-cta a {
+  font-family: var(--font-ui);
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #C9A84C;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(201,168,76,0.4);
+  padding-bottom: 4px;
+}
+.reviews-cta a:hover { color: #8A6520; }

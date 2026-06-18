@@ -1,0 +1,132 @@
+Broadway Signature Experiences L.L.C
+Website Improvement Brief
+Prepared for: Development Team  |  June 2026
+Purpose of This Document
+This brief outlines the required changes and improvements to the Broadway Signature Experiences demo website (https://inexpensive-event.staticdomains.app/). It is based on a review of the current demo build alongside an audit of leading luxury event rental companies, including Render Events, Kadeema Rentals, POSH Couture Rentals, Kate Ryan Event Rentals, and Party Bound. All changes should be made before the site launches publicly.
+1. Branding & Identity
+1.1  Logo Replacement
+The current site displays a plain letter 'B' as a placeholder. This must be replaced with the actual Broadway Signature Experiences logo provided in this document (deep green background, gold floral 'B' monogram, script wordmark below).
+Replace the placeholder 'B' in the navigation bar with the actual logo image (PNG with transparent background recommended).
+Use the full logo version in the hero section and footer.
+Provide the developer with the logo file in both full-color (PNG, transparent background) and a reversed/light version for use on dark backgrounds.
+Note: A transparent-background version of the logo is needed for the navbar. The provided logo has a dark green square background — please export a version without the background.
+1.2  Brand Fonts
+The website fonts must match the brand identity. The logo uses a script/calligraphy font for 'Broadway Signature' and a serif spaced font for 'Events L.L.C.' Please provide the developer with:
+The script/calligraphy font used in the logo wordmark — to be used for headings and display text.
+The secondary serif or elegant sans-serif font used for body text and subheadings.
+Font files or Google Fonts / Adobe Fonts names so the developer can embed them correctly.
+Note to developer: Until font names are confirmed, use 'Cormorant Garamond' (Google Fonts) for headings and 'Lato' or 'Montserrat' (Light weight) for body text as elegant placeholders that match the brand aesthetic.
+1.3  Colour Palette
+The site's colour scheme must align with the logo. The primary palette is:
+Primary brand colour — use for headers, section backgrounds, and navbar. Hex: #0F3D2E (or match exact shade from logo background).: Deep Forest Green:
+Accent and highlight colour — use for CTAs, section dividers, and italic/display text. Hex: #C9A84C.: Warm Gold / Champagne:
+Page background and light section fills. Hex: #FAF7F2.: Off-White / Cream:
+Body copy. Hex: #1A1A1A.: Charcoal / Near-Black:
+Review every section of the current site and update any colour that does not match this palette.
+2. Remove All Emojis — Replace with Elegant Icons
+The current website uses emojis extensively throughout every section. This undermines the luxury, elegant positioning of Broadway Signature Experiences. All emojis must be removed and replaced with refined SVG icon emblems that match the brand palette.
+2.1  Locations Where Emojis Currently Appear
+Services cards on homepage (e.g. 🎪 Event Rentals, 📋 Event Planning, 💍 Wedding Services, etc.)
+'Why Choose Us' section (e.g. 💬, 🤝, ✨, 🏆, 🚛)
+'How It Works' numbered steps (e.g. 💬, 📋, 🤝, 🚛, 🌟, ✓)
+Footer social media links (currently shown as 📷, 💬, 🎵, 📌)
+Footer contact info (currently using 📞, ✉, 📍 for phone, email, address)
+Scrolling ticker/banner on homepage
+2.2  Required Icon Style
+Replace all emojis with one of the following approaches (developer to confirm which is available):
+SVG line icons in gold (#C9A84C) on a dark green background — recommended for service cards and feature sections. Use icon libraries such as Feather Icons, Heroicons, or Phosphor Icons (all free, SVG-based).
+Custom gold monogram or floral emblems for section dividers, consistent with the logo's floral motif.
+For social media icons in the footer: use the official brand SVG icons (Instagram, Facebook, TikTok, Pinterest) — white or gold fill.
+Reference: Sites like Kadeema Rentals, Party Bound, and POSH Couture Rentals use clean SVG icons or none at all — their elegance comes from whitespace and typography, not decorative symbols.
+2.3  Ticker / Marquee Banner
+The scrolling ticker at the top of the homepage uses diamond symbols (◆) as separators between phrases. This is acceptable as a design element — but ensure the text itself contains no emojis and that the separator symbol is refined (◆ or a thin vertical bar |).
+3. Hero Section
+3.1  Background Visual
+The current hero section appears to use a solid colour or generic background. Top event rental sites lead with a full-screen, cinematic photograph or video of a real, beautifully designed event. This is the single highest-impact change on the page.
+Replace the hero background with a full-bleed, high-resolution photograph of a real event we have produced — ideally a wedding reception or gala setup that showcases our aesthetic: deep greens, golds, florals, draped linens.
+If a short event video is available (15–30 seconds, no audio required), consider using an autoplay looping video in the hero instead. This dramatically increases perceived credibility and luxury.
+The headline, subheadline, and CTA buttons must remain clearly legible — use a semi-transparent dark overlay on the image if needed.
+3.2  CTA Buttons
+The two CTA buttons ('Schedule Your Consultation' and 'Explore Our Services') are well-placed. Ensure they are styled in brand colours: the primary CTA in gold with dark green text, the secondary as an outlined/ghost button.
+4. Services Section
+4.1  Service Cards — Add Real Photography
+Each service card currently contains only an emoji icon and text. Top competitors (Render Events, Kadeema Rentals, The Wild Ones Rentals) use real photographs of each category — a photo of an elegantly set table for 'Table & Chair Rentals', a photo of a flower wall for 'Backdrops & Decor', etc.
+Add a real photograph to each service card. Images should be full-colour, professionally lit, and consistent in style.
+If professional photos are not yet available, use high-quality licensed photos from Unsplash or Pexels as placeholders — but plan to replace these with actual event photography as soon as possible.
+Remove the emoji icons from service cards. If an icon is needed alongside the photo, use an SVG line icon (see Section 2).
+4.2  Browsable Inventory / Catalog
+One of the most significant missing features compared to top competitors is a browsable inventory catalog. Sites like Kadeema Rentals, Kate Ryan Event Rentals, and Render Events allow visitors to browse items by category (e.g., seating, linens, backdrops) and submit a wishlist or quote request directly from the catalog page.
+Add an 'Our Inventory' or 'Rental Catalog' section to the website, even if it is a simple photo grid organized by category.
+Each item or category should link to an inquiry form pre-populated with that item's details.
+Recommended future integration: Goodshuffle Pro's website integration allows clients to browse, add items to a wishlist, and submit quote requests online. This has driven significant revenue for comparable companies and is worth exploring as the business grows.
+5. Gallery & Portfolio
+The site includes a Gallery page in the navigation, but it must be populated with real event photography before launch. A strong visual portfolio is one of the most powerful trust signals for a luxury event company.
+Organize the gallery by event type: Weddings, Corporate Events, Private Parties, Galas.
+Each image should be high-resolution (at least 1200px wide), professionally captured.
+Consider adding a 'Lookbook' or 'Styled Events' sub-section showing fully styled setups with listed items — this bridges gallery and catalog, and top competitors (Kadeema Rentals, Event Rentals by B) use this to great effect.
+Add an Instagram feed integration to the gallery or footer to pull in real-time social content.
+6. Social Proof & Credibility
+6.1  Testimonials
+The current site includes three testimonials, which is a good start. Improvements:
+Add real client names and photographs where permission has been granted — a real name with a real photo is significantly more credible than initials.
+Add a 'Read More Reviews' link pointing to the Google Business profile or other review platform.
+Consider embedding a Google Reviews widget for live, third-party-verified reviews.
+6.2  Notable Clients & Partnerships
+If Broadway Signature Experiences has worked with recognizable venues, brands, or organizations, list them on the homepage with their logos. Top competitors like Kadeema Rentals and Render Events feature client logos prominently — it instantly signals credibility.
+6.3  Press / Features
+If the company has been featured in any local press, wedding blogs, or industry publications, add an 'As Featured In' strip with logos on the homepage.
+7. Footer
+7.1  Social Media Icons
+The current footer displays social media links as emoji characters (📷, 💬, 🎵, 📌). These must be replaced with the official SVG icons for each platform:
+Instagram — use the official Instagram SVG glyph
+Facebook — use the official Facebook SVG glyph
+TikTok — use the official TikTok SVG glyph
+Pinterest — use the official Pinterest SVG glyph
+All icons should be white or gold (#C9A84C) on the dark green footer background. Size: approximately 20–24px.
+7.2  Contact Info Icons
+The footer contact section currently uses emoji for phone (📞), email (✉), and address (📍). Replace these with matching SVG line icons from a consistent icon library (e.g., Feather Icons: 'phone', 'mail', 'map-pin').
+7.3  Footer Logo
+Ensure the actual Broadway Signature logo (light/reversed version) appears in the footer, not placeholder text.
+7.4  Copyright Year & Legal Links
+Update copyright year to 2026. Ensure Privacy Policy and Terms of Service pages are live and linked — currently they link to '#' (empty).
+8. Navigation
+The navigation currently shows 'Broadway Signature' as text in the top-left. Replace with the actual logo image.
+Ensure the navbar is sticky (stays visible on scroll) — this is standard for luxury service websites.
+On mobile, the hamburger menu should open smoothly with the same brand styling.
+Consider adding a phone number in the top-right corner of the navbar ('Call Us: (323) 555-0198') — many clients prefer to call directly from a desktop visit.
+9. Contact & Consultation Page
+The consultation form is a core conversion point. Ensure it requests: name, email, phone, event date, event type, approximate guest count, and a message field.
+Add a confirmation message or redirect after form submission ('Thank you — we will be in touch within 24 hours').
+Consider embedding a Calendly or similar scheduling tool so clients can book a consultation time slot directly, rather than waiting for follow-up.
+The current phone number (323) 555-0198 appears to be a placeholder. Replace with the actual business phone number before launch.
+Similarly, the email 'info@broadwaysignature.com' should be confirmed as the active business email.
+10. Mobile Optimization & Performance
+Test every page on iOS and Android — particularly the services dropdown, gallery grid, and consultation form.
+Compress all images before uploading — use WebP format where possible. Large uncompressed images are the most common cause of slow luxury websites.
+Ensure page load time is under 3 seconds on mobile. Use Google PageSpeed Insights to measure and address any failing items before launch.
+All fonts, icons, and layout elements must render correctly at 375px (iPhone SE) and 390px (iPhone 15) widths.
+11. SEO & Meta Information
+The current meta description reads: 'Broadway Signature Experiences delivers luxury event rentals, full-service event planning, and personalized event design.' This is good — keep it.
+Ensure each service sub-page (wedding rentals, corporate events, etc.) has its own unique, keyword-rich meta title and description.
+Add an XML sitemap and submit it to Google Search Console.
+Update the page title format to: '[Page Name] | Broadway Signature Experiences — Los Angeles Event Rentals'.
+Ensure the Google Business Profile address, phone, and website match exactly what is on the website.
+12. Priority Checklist for Developer
+The following items are required before the site goes live, in order of priority:
+[CRITICAL] Replace all emojis with SVG icons (Sections 2 & 7)
+[CRITICAL] Replace placeholder 'B' logo with actual Broadway Signature logo throughout
+[CRITICAL] Update fonts to match brand (Section 1.2)
+[CRITICAL] Update colour palette to match brand green and gold (Section 1.3)
+[CRITICAL] Replace placeholder phone number and email with real business contact details
+[CRITICAL] Add real hero photograph or video (Section 3.1)
+[HIGH] Add service card photographs (Section 4.1)
+[HIGH] Populate Gallery page with real event photography (Section 5)
+[HIGH] Replace social media emoji icons in footer with official SVG icons (Section 7.1)
+[HIGH] Make Privacy Policy and Terms of Service pages live (Section 7.4)
+[MEDIUM] Add browsable inventory catalog or photo grid (Section 4.2)
+[MEDIUM] Add Google Reviews widget or expanded testimonials (Section 6.1)
+[MEDIUM] Embed scheduling tool (Calendly or similar) on contact page (Section 9)
+[MEDIUM] Optimize images for mobile and performance (Section 10)
+[LOW] Add blog or 'Styled Events' lookbook section (Section 5)
+[LOW] Add Instagram feed integration to gallery (Section 5)
+Broadway Signature Experiences L.L.C  —  Website Brief  —  June 2026
